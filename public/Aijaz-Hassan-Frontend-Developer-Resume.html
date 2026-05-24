@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aijaz Hassan - Frontend Developer Resume</title>
+    <style>
+      * { box-sizing: border-box; }
+      body { margin: 0; color: #16263b; background: #eef3f9; font: 14px Arial, sans-serif; }
+      .page { width: min(820px, 100%); min-height: 1050px; margin: 30px auto; padding: 54px 58px; background: white; box-shadow: 0 12px 32px #c8d4e2; }
+      h1 { margin: 0 0 8px; color: #071729; font-size: 34px; }
+      h2 { margin: 30px 0 12px; padding-bottom: 7px; color: #0c63de; border-bottom: 2px solid #e7eef8; font-size: 15px; letter-spacing: 1.3px; text-transform: uppercase; }
+      h3 { margin: 0 0 5px; font-size: 16px; }
+      p { margin: 0; color: #4e6078; line-height: 1.6; }
+      ul { margin: 10px 0 0; padding-left: 18px; color: #40536c; line-height: 1.65; }
+      .header { border-bottom: 3px solid #0c63de; padding-bottom: 20px; }
+      .role { color: #0c63de; font-size: 18px; font-weight: bold; }
+      .meta { display: flex; flex-wrap: wrap; gap: 17px; margin-top: 14px; color: #4e6078; }
+      .row { display: flex; justify-content: space-between; gap: 20px; }
+      .period { color: #0c63de; font-weight: bold; white-space: nowrap; }
+      .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .chips span { padding: 7px 12px; color: #0955bc; border-radius: 16px; background: #eaf2ff; font-weight: bold; }
+      .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+      .project { padding: 14px; border: 1px solid #e1e9f4; border-radius: 8px; }
+      .print { position: fixed; top: 20px; right: 20px; padding: 12px 18px; color: white; border: 0; border-radius: 7px; background: #0c63de; font-weight: bold; cursor: pointer; }
+      @media print { body { background: white; } .page { margin: 0; padding: 36px 44px; box-shadow: none; } .print { display: none; } }
+      @media (max-width: 640px) { .page { margin: 0; padding: 34px 25px; } .projects { grid-template-columns: 1fr; } .row { flex-direction: column; gap: 5px; } .print { display: none; } }
+    </style>
+  </head>
+  <body>
+    <button class="print" onclick="window.print()">Save as PDF</button>
+    <main class="page">
+      <header class="header">
+        <h1>Aijaz Hassan</h1>
+        <p class="role">Frontend Developer</p>
+        <div class="meta">
+          <span>India</span>
+          <span>hello@aijazfrontend.dev</span>
+          <span>github.com</span>
+          <span>linkedin.com</span>
+        </div>
+      </header>
+      <h2>Professional Summary</h2>
+      <p>Frontend Developer with 1 year of internship experience creating responsive interfaces using React.js, JavaScript, HTML, and CSS. Comfortable integrating APIs, resolving UI issues, and collaborating through Git and GitHub.</p>
+      <h2>Technical Skills</h2>
+      <div class="chips">
+        <span>React.js</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span>
+        <span>REST APIs</span><span>Responsive Design</span><span>Git / GitHub</span><span>UI Debugging</span>
+      </div>
+      <h2>Internship Experience</h2>
+      <section>
+        <div class="row">
+          <div><h3>Frontend Developer Intern</h3><p>Digital Product Studio</p></div>
+          <p class="period">May 2025 - May 2026</p>
+        </div>
+        <ul>
+          <li>Built reusable React.js components and responsive page layouts with JavaScript, HTML, and CSS.</li>
+          <li>Integrated REST APIs and implemented clear loading, data, and error user interface states.</li>
+          <li>Debugged visual and interaction issues across common screen sizes and browsers.</li>
+          <li>Collaborated using Git/GitHub workflows, feature branches, and code review feedback.</li>
+        </ul>
+      </section>
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project"><h3>E-commerce Website</h3><p>Product browsing, filtering, cart interaction, and responsive checkout interface using React.js.</p></div>
+        <div class="project"><h3>Weather App</h3><p>Live weather search dashboard powered by API integration and clear visual forecast cards.</p></div>
+        <div class="project"><h3>Portfolio Website</h3><p>Responsive React portfolio featuring structured sections, animations, and contact actions.</p></div>
+        <div class="project"><h3>Login/Register System</h3><p>Accessible authentication screens with input validation and polished feedback states.</p></div>
+      </div>
+      <h2>Education</h2>
+      <div class="row">
+        <div><h3>Bachelor's Degree in Computer Science</h3><p>University of Technology</p></div>
+        <p class="period">2021 - 2025</p>
+      </div>
+    </main>
+  </body>
+</html>
